@@ -1,0 +1,54 @@
+# My Personal Resume Website
+
+## 📌 Project Overview
+
+This project is a personal resume website developed using HTML. It presents my educational background, technical skills, projects, internship experience, and certifications in a simple and structured format.
+
+The website provides a digital version of my resume, making it easy for recruiters and others to explore my academic qualifications and technical experience.
+
+## 🚀 Features
+
+- Personal information and contact details
+- Career objective
+- Educational qualifications
+- Technical skills
+- Academic and personal projects
+- Internship experience
+- Professional certifications
+- LinkedIn and GitHub profile links
+
+## 🛠️ Technologies Used
+
+- HTML5
+- HTML Tables
+- HTML Forms and Links
+- HTML Lists
+
+## 📂 Project Structure
+
+```text
+Resume/
+│
+├── index.html
+└── README.md
+```
+
+## 🌐 Live Demo
+
+[View My Resume Website](https://resume-ochre-eta.vercel.app/)
+
+## 👩‍💻 About Me
+
+I am a B.Tech Computer Science and Engineering student interested in Full Stack Development, Python programming, problem-solving, and emerging technologies.
+
+I enjoy developing practical applications and continuously improving my technical skills.
+
+## 📬 Contact
+
+- **Email:** prathyusha202122@gmail.com
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/prathyusha-arepalli-92b163423)
+- **GitHub:** [My GitHub Profile](https://github.com/prathyusha202122-cell)
+
+---
+
+⭐ Thank you for visiting my Resume repository!
